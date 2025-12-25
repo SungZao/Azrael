@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>PBdoc - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+  <header>
+    <span>Maple Ridge</span>
+  </header>
+
+  <main>
+    <div class="login-card">
+      <img src="federal.png" style="width: 210px; height: 120px;"  class="logo">
+
+      <label>User</label>
+      <div class="input-box">
+        <span class="icon">👤</span>
+        <input type="text" id="user" placeholder="User ID">
+      </div>
+
+      <label>Password</label>
+      <div class="input-box">
+        <span class="icon">🔒</span>
+        <input type="password" id="pass" placeholder="Password">
+      </div>
+
+      <button class="btn-primary" onclick="login()">➡ Login</button>
+
+      <button class="btn-secondary">First Access</button>
+
+
+
+      <p id="error">Senha errada</p>
+    </div>
+  </main>
+
+  <footer>
+    <img src="rpd2.png" style="width: 80px; height: 40px;">
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
